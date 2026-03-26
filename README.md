@@ -60,7 +60,7 @@ const styles = StyleSheet.create({
 
 ### Typography
 
-The library is designed to use the `Poppins` font as in [the rebranding page](https://design.fintual.com/proyectos/rebranding/).
+The library is designed to use the `Poppins` font.
 
 > Note: In order to use the required font you should install the font for your platform.
 >

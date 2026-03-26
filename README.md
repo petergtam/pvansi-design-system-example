@@ -22,7 +22,7 @@ For react-native it would be a matter of using the library as is. It should work
 
 ### Colors
 
-The library exposes the set of colors defined in [the rebranding page](https://design.fintual.com/proyectos/rebranding/) and could be used as part of any react component or a react-native style.
+The library exposes the set of colors and could be used as part of any react component or a react-native style.
 
 #### React
 
